@@ -1,0 +1,16 @@
+# dependencies / build
+node_modules/
+.next/
+out/
+dist/
+
+# env files - never commit real secrets
+.env
+.env.local
+.env*.local
+
+# os / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
